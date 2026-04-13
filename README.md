@@ -1,5 +1,5 @@
 # 💫 About Me:
- 3D Generalist, Aspiring Game Developer, BTech Student at Maharshi Dayanand University, Tech Enthusiast o(*￣▽￣*)ブ <br>  Worked on two game projects so far.  (╯°□°）╯︵ ┻━┻<br>　Software Developer Using Python, C++ and Java.（￣︶￣）↗<br>Have completed 3 design internships. 〒▽〒 <br> Looking forward to make more projects and collaborate with others ^_____^
+ 3D Generalist, Aspiring Game Developer, BTech Student at Maharshi Dayanand University, Tech Enthusiast o(*￣▽￣*)ブ <br>Worked on two game projects so far.  (╯°□°）╯︵ ┻━┻<br>　Software Developer Using Python, C++ and Java.（￣︶￣）↗<br>Have completed 3 design internships. 〒▽〒 <br> Looking forward to make more projects and collaborate with others ^_____^
 
 
 ## 🌐 Socials:
